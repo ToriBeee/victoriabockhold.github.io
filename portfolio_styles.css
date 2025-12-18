@@ -1,0 +1,122 @@
+/* Base colors */
+:root {
+  --tan: #F4E7D3;
+  --navy: #2A4B74;
+  --max-width: 1100px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, serif;
+  background-color: var(--tan);
+  color: var(--navy);
+}
+
+/* HEADER ----------------------------------------------------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  width: 150px; /* matched to your screenshot scale */
+}
+
+.nav-center {
+  display: flex;
+  gap: 30px;
+  font-size: 18px;
+}
+
+.nav-center a {
+  text-decoration: none;
+  color: var(--navy);
+}
+
+.socials a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 20px;
+}
+
+/* TITLE SECTION ---------------------------------------------- */
+.title-section {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.title-section h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+/* VIDEO SECTION ---------------------------------------------- */
+.video-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+video {
+  width: 80%;
+  max-width: var(--max-width);
+  border-radius: 6px;
+}
+
+/* BLOB BUTTONS ------------------------------------------------ */
+.blob-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 80px;
+}
+
+.blob-btn img {
+  width: 260px;
+  transition: transform 0.2s ease;
+}
+
+/* Hover animation enabled later */
+.blob-btn:hover img {
+  transform: scale(1.05);
+}
+
+/* FOOTER ------------------------------------------------------ */
+.footer {
+  text-align: center;
+  padding: 30px;
+  color: var(--navy);
+}
+
+.footer-socials a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 20px;
+}
+
+/* RESPONSIVE -------------------------------------------------- */
+@media (max-width: 700px) {
+  .logo {
+    width: 120px;
+  }
+
+  .nav-center {
+    gap: 15px;
+    font-size: 16px;
+  }
+
+  .blob-buttons {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .blob-btn img {
+    width: 220px;
+  }
+}
